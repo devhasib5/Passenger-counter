@@ -1,0 +1,50 @@
+body{
+    background: linear-gradient(to right, #02060e, #0356c5);
+    font-family: system-ui;
+    font-weight: bold;
+    text-align: center;
+}
+h1 {
+    color: black;
+}
+h2 {
+    color: black;
+}
+p {
+    color: black;
+}
+.container {
+    background-color: white;
+    margin: auto;
+    border: 2px solid #0ff;
+    border-radius: 8px;
+    max-width: 50%;
+    color: black;
+    margin-top: 50px;
+    
+}
+button {
+    background-color: #addff1; 
+    border: 2px solid #0ff;
+    color: #003152;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    width: 200px;
+    margin-top: 15px;
+    border-radius: 8px;
+}  
+#increment-btn:hover {
+    transform: scale(1.05);
+} 
+#save-btn{
+    background: transparent;
+    color: white;
+     color:#0356c5;
+     background-color: #003152;
+}
+#save-btn:hover {
+    transform: scale(1.05);
+    
+}
+
+  
